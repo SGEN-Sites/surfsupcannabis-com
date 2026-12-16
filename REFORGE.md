@@ -1,4 +1,4 @@
-# Reforge record — surfsupcannabis-com
+# Reforge record: surfsupcannabis-com
 
 - Source: (not recorded)
 - Preview: https://sgen-sites.github.io/surfsupcannabis-com/
@@ -15,4 +15,4 @@ recoverable with `git log` and reversible with `git revert`.
 - C31 Mobile menu toggle is a named button placed on the right
 - C32 Mobile optimization is present in the produced output
 
-Demo copy stays noindex until the client signs.
+This preview is a concept and stays out of search engines.
